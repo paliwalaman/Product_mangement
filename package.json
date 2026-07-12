@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "vite",
     "server": "node server/app.js",
-    "test:api": "node server/integration-test.js",
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview"
